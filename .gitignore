@@ -2,3 +2,10 @@ node_modules
 dist
 .env
 *.local
+
+# Design & planning files
+AGENTS.md
+PRODUCT.md
+DESIGN.md
+plan.md
+development-plan.md
