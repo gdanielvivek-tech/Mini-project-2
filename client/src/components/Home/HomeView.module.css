@@ -1,0 +1,96 @@
+.view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 180px);
+  text-align: center;
+  padding: 32px 24px;
+}
+
+.artwork {
+  width: min(400px, 80vw);
+  height: min(400px, 80vw);
+  border-radius: var(--radius-lg);
+  object-fit: cover;
+  margin-bottom: 32px;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
+  background: var(--bg-elevated);
+  transition: opacity var(--duration-normal) var(--ease-out);
+}
+
+.trackTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 4vw, 2rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  line-height: 1.2;
+}
+
+.artist {
+  font-size: clamp(0.875rem, 2vw, 1.125rem);
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+}
+
+.playBtn {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-full);
+  background: var(--accent);
+  color: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: none;
+  transition: transform var(--duration-fast) var(--ease-out),
+              background var(--duration-fast) var(--ease-out);
+}
+
+.playBtn:hover {
+  transform: scale(1.06);
+}
+
+.playBtn:active {
+  transform: scale(0.97);
+}
+
+.placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  color: var(--text-muted);
+}
+
+.placeholderIcon {
+  opacity: 0.3;
+}
+
+.placeholderText {
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.likeBtn {
+  margin-top: 16px;
+  padding: 8px;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-radius: var(--radius-full);
+  transition: color var(--duration-fast) var(--ease-out),
+              transform var(--duration-fast) var(--ease-out);
+  background: none;
+  border: none;
+  display: inline-flex;
+}
+
+.likeBtn:hover {
+  transform: scale(1.15);
+}
+
+.likeBtnActive {
+  color: var(--accent);
+}

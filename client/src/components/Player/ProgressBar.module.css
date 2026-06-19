@@ -1,0 +1,82 @@
+.wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.time {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  min-width: 36px;
+  flex-shrink: 0;
+}
+
+.timeRight {
+  text-align: right;
+}
+
+.track {
+  flex: 1;
+  height: 4px;
+  -webkit-appearance: none;
+  appearance: none;
+  background: var(--bg-hover);
+  border-radius: var(--radius-full);
+  outline: none;
+  cursor: pointer;
+}
+
+.track::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: var(--radius-full);
+  background: var(--bg-hover);
+}
+
+.track::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 0;
+  height: 0;
+  border-radius: var(--radius-full);
+  background: var(--accent);
+  transition: width var(--duration-fast) var(--ease-out),
+              height var(--duration-fast) var(--ease-out);
+}
+
+.track:hover::-webkit-slider-thumb {
+  width: 12px;
+  height: 12px;
+}
+
+.track::-moz-range-track {
+  height: 4px;
+  border-radius: var(--radius-full);
+  background: var(--bg-hover);
+  border: none;
+}
+
+.track::-moz-range-thumb {
+  width: 0;
+  height: 0;
+  border-radius: var(--radius-full);
+  background: var(--accent);
+  border: none;
+  transition: width var(--duration-fast) var(--ease-out),
+              height var(--duration-fast) var(--ease-out);
+}
+
+.track:hover::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+}
+
+.fill {
+  position: relative;
+  height: 4px;
+  border-radius: var(--radius-full);
+  background: var(--accent);
+  pointer-events: none;
+  transition: width 0.3s linear;
+}

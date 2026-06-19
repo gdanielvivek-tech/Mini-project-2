@@ -1,0 +1,82 @@
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.controlBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--ease-out),
+              transform var(--duration-fast) var(--ease-out);
+  background: none;
+  border: none;
+}
+
+.controlBtn:hover {
+  color: var(--text-primary);
+  transform: scale(1.05);
+}
+
+.controlBtn:active {
+  transform: scale(0.93);
+}
+
+.playBtn {
+  width: 40px;
+  height: 40px;
+  background: var(--accent);
+  color: var(--bg-primary);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: none;
+  transition: transform var(--duration-fast) var(--ease-out);
+}
+
+.playBtn:hover {
+  transform: scale(1.06);
+}
+
+.playBtn:active {
+  transform: scale(0.95);
+}
+
+.active {
+  color: var(--accent);
+}
+
+.repeatOne {
+  position: relative;
+}
+
+.repeatBadge {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  font-size: 0.5rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+@media (max-width: 767px) {
+  .controls {
+    gap: 2px;
+  }
+  .controlBtn {
+    width: 32px;
+    height: 32px;
+  }
+  .playBtn {
+    width: 36px;
+    height: 36px;
+  }
+}

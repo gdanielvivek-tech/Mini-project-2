@@ -1,0 +1,77 @@
+.mini {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  padding: 4px;
+  transition: background var(--duration-fast) var(--ease-out);
+  min-width: 0;
+}
+
+.mini:hover {
+  background: var(--bg-hover);
+}
+
+.cover {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  flex-shrink: 0;
+  background: var(--bg-hover);
+}
+
+.info {
+  min-width: 0;
+  flex: 1;
+}
+
+.title {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.3;
+}
+
+.artist {
+  font-size: 0.6875rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.placeholder {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px;
+  color: var(--text-muted);
+}
+
+.placeholderCover {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-hover);
+  flex-shrink: 0;
+}
+
+.placeholderText {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 767px) {
+  .cover, .placeholderCover {
+    width: 36px;
+    height: 36px;
+  }
+  .mini {
+    gap: 8px;
+  }
+}
